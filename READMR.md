@@ -1,10 +1,6 @@
-# TO DO LIST
+# To Do List
 
-## Nama
-Monisa Agi Tamara
-
-## Deskripsi
-Aplikasi To Do List sederhana menggunakan HTML, CSS, dan JavaScript.
+Project sederhana To Do List.
 
 ## Fitur
 - Login
@@ -13,16 +9,4 @@ Aplikasi To Do List sederhana menggunakan HTML, CSS, dan JavaScript.
 - Hapus Tugas
 - Cari Tugas
 
-## Cara Menjalankan
-1. Buka login.html
-2. Login dengan:
-   - Username : admin
-   - Password : 123
-3. Kelola daftar tugas.
-
-## Struktur Folder
-- login.html
-- index.html
-- style.css
-- script.js
-- README.md
+Dibuat untuk memenuhi tugas UAS Git dan GitHub.
