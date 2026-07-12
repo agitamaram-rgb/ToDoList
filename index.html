@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<title>To Do List</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>TO DO LIST</h1>
+
+<input type="text" id="tugas" placeholder="Masukkan Tugas">
+
+<button onclick="tambah()">Tambah</button>
+
+<br><br>
+
+<input type="text" id="cari" placeholder="Cari Tugas" onkeyup="cariData()">
+
+<br><br>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>No</th>
+
+<th>Tugas</th>
+
+<th>Aksi</th>
+
+</tr>
+
+</thead>
+
+<tbody id="data">
+
+</tbody>
+
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>

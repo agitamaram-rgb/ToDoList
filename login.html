@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="login">
+<h2>LOGIN</h2>
+
+<input type="text" id="username" placeholder="Username">
+
+<input type="password" id="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<p id="pesan"></p>
+
+</div>
+
+<script>
+
+function login(){
+
+let user=document.getElementById("username").value;
+let pass=document.getElementById("password").value;
+
+if(user=="monisagitaa" && pass=="123"){
+
+window.location="index.html";
+
+}else{
+
+document.getElementById("pesan").innerHTML="Username atau Password Salah";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
